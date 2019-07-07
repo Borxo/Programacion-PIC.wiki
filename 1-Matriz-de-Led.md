@@ -1,10 +1,28 @@
 ## Introducción 
 Si buscan por internet se encuentran millones de paginas donde se puede buscar información sobre las susodichas “Matriz de Led”, aun así, siempre se tienen las mismas dudas y los mismos códigos repartidos por la red. Por ello en este apartado se analizará desde cero este sistema y se creará el código desde cero. 
-![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/kit-matriz-led-max7219.jpg)
+
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/kit-matriz-led-max7219_2.jpg)
 ## ¿Qué es una matriz de Led? 
 Una matriz de led se trata de un conjunto de distintos LED que suelen tener una disposición tanto rectangular como cuadrada, los tamaños habituales son de 4X4, 8X8…etc. Muchos modelos comerciales permiten conectarles en cascada para conseguir una matriz mucho mas grande. 
 Como se ha comentado anteriormente la matriz de led esta formada por un conjunto de diferente led, habitualmente del mismo color, donde el claveado se dividirá en columnas y filas.
 ![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/Tipo_Matriz_Led.png)
-**Esto no afecta al funcionamiento de matriz, pero si hay que tenerlo encuentra tanto a la hora de montar la Matriz de Led, como en la programación del código que se va a utilizar. **
+**Esto no afecta al funcionamiento de matriz, pero si hay que tenerlo encuentra tanto a la hora de montar la Matriz de Led, como en la programación del código que se va a utilizar.**
 ## Funcionamiento 
 Lo que se busca conseguir con la Matriz de Led es encender unos leds y otros tenerles apagados, produciendo así la imagen que se desea. Llegados a este punto se preguntará ¿Cómo se puede seleccionar los leds se desean encender si todos están interconectados?, la clave esta en la multiplexación que se puede utilizar tanto en las columnas o en las filas de la Matriz. 
+
+Multiplexación, permite seleccionar una fuente de datos y mandarla por un canal, en este caso se utilizará para activar cada una de las filas o columnas y dependiendo de los leds que se encuentren activados, consiguiendo así que se enciendan los led deseados.
+  
+Para realizar la multiplexación se debe realizar un desplazamiento de un bit a través de las columnas o filas, es decir, se mantendrá durante un breve periodo de tiempo activada una fila o columna de la matriz, mientras que por los otros terminales se mandaran la información del led que se quieren encender en esa fila o columna.  
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/Desplazamiento-01.png)
+
+En la red se encuentra muchos circuitos realizados con driver especiales o con dispositivos combinacionales como el 74LS194, se trata de un registro desplazamiento universal, que permite rotar un bit por sus salidas al ritmo que le marca una señal de reloj. En este caso se va a realiza de una manera mucho mas sencilla, aunque conlleve el uso de algún componente más.
+## Circuito de  multiplexación 
+La misión como se ha comentado anteriormente es el desplazar un bit a lo largo de las filas o columna en forma de bucle. Para ello se realiza el siguiente circuito.
+
+**¡ATENCIÓN! Dependiendo de la distribución de los led se tendrá que elegir el tipo de transistor en el caso de que se quiere realizar el desplazamiento de un bit a nivel ALTO se elegirá un transistor NPN , si se desea el caso contrario se deberá utilizar transistores PNP.**
+
+
+
+
+
+
