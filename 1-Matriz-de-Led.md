@@ -1,0 +1,5 @@
+## Introducción 
+Si buscan por internet se encuentran millones de paginas donde se puede buscar información sobre las susodichas “Matriz de Led”, aun así, siempre se tienen las mismas dudas y los mismos códigos repartidos por la red. Por ello en este apartado se analizará desde cero este sistema y se creará el código desde cero. 
+## ¿Qué es una matriz de Led? 
+Una matriz de led se trata de un conjunto de distintos LED que suelen tener una disposición tanto rectangular como cuadrada, los tamaños habituales son de 4X4, 8X8…etc. Muchos modelos comerciales permiten conectarles en cascada para conseguir una matriz mucho mas grande. 
+Como se ha comentado anteriormente la matriz de led esta formada por un conjunto de diferente led, habitualmente del mismo color, donde el claveado se dividirá en columnas y filas.
