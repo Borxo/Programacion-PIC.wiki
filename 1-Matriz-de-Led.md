@@ -21,8 +21,13 @@ La misión como se ha comentado anteriormente es el desplazar un bit a lo largo 
 
 **¡ATENCIÓN! Dependiendo de la distribución de los led se tendrá que elegir el tipo de transistor en el caso de que se quiere realizar el desplazamiento de un bit a nivel ALTO se elegirá un transistor NPN , si se desea el caso contrario se deberá utilizar transistores PNP.**
 
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/Transistores-04-01.png)
 
+Transistor PNP, se conectará el pin del microcontrolador a la base del transistor, a través de una resistencia de un 1K Ohm, el emisor se conectará a Vcc y por último se conectará el colector al pin de la matriz. Cuando en la base se encuentra una tensión mayor de 0V, no permite el paso de tensión entre el emisor y colector del transistor, si por el contrario se suministrara en la base una tensión de 0V o menor permite el paso de la tensión entre el emisor y el colector. 
 
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/pnp.png)
 
+En cuanto a los transistores NPN se conecta se conectará la base al microcontrolador por medio de una resistencia de 1K Ohm, en este caso se conectará el colector al pin de la Matriz de Led y emisor a GND. Cuando en la base tiene una tensión de 0V no deja pasar la tensión que se encuentra en el colector al emisor y por el contrario si se suministra los 5V permite el paso de tensión del colector al emisor. 
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/npn-01.png)
 
 
