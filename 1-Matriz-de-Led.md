@@ -28,5 +28,10 @@ Transistor PNP, se conectará el pin del microcontrolador a la base del transist
 
 En cuanto a los transistores NPN se conecta se conectará la base al microcontrolador por medio de una resistencia de 1K Ohm, en este caso se conectará el colector al pin de la Matriz de Led y emisor a GND. Cuando en la base tiene una tensión de 0V no deja pasar la tensión que se encuentra en el colector al emisor y por el contrario si se suministra los 5V permite el paso de tensión del colector al emisor. 
 ![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/npn-01.png)
-
+## Mostrar una imagen 
+Para visualizar un carácter, un dibujo o cualquier símbolo que se quiera se debe planificar como se va a mostrar en la matriz. Como se ha comentado en el apartado anterior de la multiplexación, por un lado, se realiza el desplazamiento de un bit en bucle y por el otro se introducen los datos que se quieren mostrar. 
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/planificacion.png)
+En primer lugar, hay que tener muy claro por donde debe empezar la secuencia, por lo que la primera fila y columna será el “0,0” el punto de partida. Por lo que cuando se active la Columna 0, los terminales de las filas se introducirá los datos necesarios para que se enciendan solo los leds que el usuario a marcado que se enciendan, esto se realiza en cada columna de la matriz cíclicamente permitiendo visualizar la imagen final
 ![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/GIF-CORAZON.gif)
+Al final lo que se consigue es un parpadeo continuo del led, la cual a una velocidad muy baja no se podría aprecias la imagen que se esta mostrando, pero a una velocidad muy alta donde el ojo humano es incapaz de apreciar ese parpadeo parecerá que la imagen esta fija. 
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/GIF-CORAZON_rapido.gif)
