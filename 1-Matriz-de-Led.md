@@ -35,3 +35,8 @@ En primer lugar, hay que tener muy claro por donde debe empezar la secuencia, po
 ![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/GIF-CORAZON.gif)
 Al final lo que se consigue es un parpadeo continuo del led, la cual a una velocidad muy baja no se podría aprecias la imagen que se esta mostrando, pero a una velocidad muy alta donde el ojo humano es incapaz de apreciar ese parpadeo parecerá que la imagen esta fija. 
 ![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/GIF-CORAZON_rapido.gif)
+## Circuito Matriz de Led 
+El diseño de una matriz de led es muy sencillo, con paciencia, poco dinero y tiempo que se emplee puede llegar a hacerse de manera prototipo. En este caso se va a realizar una matriz de 5X5, la cual consta de 5 columnas y 5 filas. Se va a utilizar una “Perfboard” que se trata de una PCB con un estampado generalmente en cuadricula, donde se podrán soldar los leds y unos pines que se utilizarán como conectores para el resto del circuito. La dificultad de la utilización de estas placas es que el usuario debe crear las pistas, ya sea por medio de líneas de estaño o por cables rígidos. 
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/PCB_Mesa%20de%20trabajo%201.png)
+
+El esquema que se va a seguir es una colocación de los leds formando el cuadrado, en primer lugar, se soldaran con líneas de estaño los ánodos de los leds que formando así las columnas y después con ayuda de un cable rígido se soldaran los cátodos de los led formando así las filas. Por ultimo se sueldan a los extremos dos tiras de led de 5 pines cada una, donde una tira se conectarán las columnas y al otro las filas. 
