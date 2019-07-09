@@ -142,3 +142,6 @@ A continuación, se encuentra la función de interrupción que salta cada vez qu
 Dentro de la función main , se configura en primer lugar los puertos A y B como salidas, el Timer2 se configura para que empiece a contar en este caso con un prescaler y posescaler de 16, a través del registro “PR2” permitirá elegir al usuario la velocidad en la cual se realiza la interrupción haciendo que vaya más rápido o lento la multiplexación. 
 
 Se habilitan las interrupciones para que salten cuando se desborda el Timer2 y se configura el oscilador interno a 4Mhz, haciendo que cada ciclo de instrucción dure 1us.
+
+## Proyecto en Fisico
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/D-yceHkXkAc3unW.jpg)
