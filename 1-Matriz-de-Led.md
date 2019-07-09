@@ -144,6 +144,9 @@ Dentro de la función main , se configura en primer lugar los puertos A y B como
 Se habilitan las interrupciones para que salten cuando se desborda el Timer2 y se configura el oscilador interno a 4Mhz, haciendo que cada ciclo de instrucción dure 1us.
 
 Descarga:
+
 [Codigo_ Matriz_Simbolo](https://github.com/Borxo/Programacion-PIC/blob/master/Codigos/Matriz%20de%20led/Matriz_Simbolo.c)
+
+[Circuito Simulación (Proteus 8.7)](https://github.com/Borxo/Programacion-PIC/blob/master/Circuitos%20Simulaci%C3%B3n/Matriz%20de%20Led/1_Circuito_Matriz_Simbolo.pdsprj)
 ## Proyecto en Fisico
 ![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/D-yceHkXkAc3unW.jpg)
