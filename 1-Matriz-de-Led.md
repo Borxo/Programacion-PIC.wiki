@@ -6,7 +6,7 @@ Una matriz de led se trata de un conjunto de distintos LED que suelen tener una 
 Como se ha comentado anteriormente la matriz de led esta formada por un conjunto de diferente led, habitualmente del mismo color, donde el claveado se dividirá en columnas y filas.
 ![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/Tipo_Matriz_Led.png)
 **Esto no afecta al funcionamiento de matriz, pero si hay que tenerlo encuentra tanto a la hora de montar la Matriz de Led, como en la programación del código que se va a utilizar.**
-## Funcionamiento 
+## Multiplexación 
 Lo que se busca conseguir con la Matriz de Led es encender unos leds y otros tenerles apagados, produciendo así la imagen que se desea. Llegados a este punto se preguntará ¿Cómo se puede seleccionar los leds se desean encender si todos están interconectados?, la clave esta en la multiplexación que se puede utilizar tanto en las columnas o en las filas de la Matriz. 
 
 Multiplexación, permite seleccionar una fuente de datos y mandarla por un canal, en este caso se utilizará para activar cada una de las filas o columnas y dependiendo de los leds que se encuentren activados, consiguiendo así que se enciendan los led deseados.
