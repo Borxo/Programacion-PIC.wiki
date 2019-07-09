@@ -40,3 +40,13 @@ El diseño de una matriz de led es muy sencillo, con paciencia, poco dinero y ti
 ![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/PCB_Mesa%20de%20trabajo%201.png)
 
 El esquema que se va a seguir es una colocación de los leds formando el cuadrado, en primer lugar, se soldaran con líneas de estaño los ánodos de los leds que formando así las columnas y después con ayuda de un cable rígido se soldaran los cátodos de los led formando así las filas. Por ultimo se sueldan a los extremos dos tiras de led de 5 pines cada una, donde una tira se conectarán las columnas y al otro las filas. 
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/Soldar_Mesa%20de%20trabajo%201.png)
+
+Con ayuda de un multímetro se podrá comprobar si se han realizado bien las conexiones y que no haya ningún cortocircuito.
+## Circuto Final
+![](https://github.com/Borxo/Programacion-PIC/blob/master/Imagenes/circuito-01-01.png)
+Se va a utilizar el PIC16F1936, el cual consta de 3 puertos completos, donde se utilizarán dos ellos para conectar a la matriz de led. Se han escogido los transistores PNP, porque permite el funcionamiento de la matriz a nivel bajo, permitiendo así que se puedan utilizar para otros circuitos en un futuro, los cuales no den la corriente necesaria para poder encender los led. 
+
+Como se puede observar los transistores se han conectado como se describió en apartados anteriores, conectando la base a los pines del Puerto B del PIC, el emisor de 5V y el colector se ha conectado a las columnas de la matriz, esta parte del circuito es la encarga de la rotación del bit en este caso a nivel bajo de derecha a izquierda.
+
+En cuanto a las filas se han conectado unas resistencias de 330 ohm y estas a su vez conectadas a los pines del Puerto A, siendo el encargado de la colocación de los led en cada columna, estos también funcionan a nivel bajo. 
